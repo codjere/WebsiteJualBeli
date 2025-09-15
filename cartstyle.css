@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,600;0,700;1,800&family=Paytone+One&family=Poppins:ital,wght@0,400;0,600;0,700;0,800;1,400;1,800&display=swap');
+
+/* Shared styles for header and navbar */
+#header {
+    position: fixed;
+    background: wheat;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#navbar li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+}
+
+#navbar li a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: black;
+}
+
+#navbar li a:hover {
+    transform-origin: left;
+    transform: scaleX(1);
+}
+
+#navbar li a.active {
+    color: whitesmoke;
+}
+
+#navbar li a.active::after {
+    content: "";
+    width: 30%;
+    height: 2px;
+    background: whitesmoke;
+    position: relative;
+    bottom: -4px;
+    left: 20px;
+}
+
+.checkoutlayout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    padding: 20px;
+}
+
+.checkoutlayout .right {
+    background-color: #5358b3;
+    border-radius: 20px;
+    padding: 40px;
+    color: white;
+}
+
+.checkoutlayout .list img {
+    height: 70px;
+}
+
+.checkoutlayout .right .form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    border-bottom: 1px solid #7a7fe2;
+    padding-bottom: 20px;
+}
+
+.checkoutlayout .form .group:nth-child(-n+3) {
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+.checkoutlayout .form input,
+.checkoutlayout .form select {
+    width: 100%;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    margin-top: 10px;
+    border: none;
+    background-color: #6a6fc9;
+    color: #fff;
+}
+
+.checkoutlayout .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.checkoutlayout .row div:nth-child(2) {
+    font-weight: bold;
+    font-size: x-large;
+}
+
+.buttoncheckout {
+    width: 100%;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #49d8b9;
+}
+
+.returncart h1 {
+    border-top: 1px solid #eee;
+    padding: 20px 0;
+}
+
+.returncart .list .item img {
+    height: 80px;
+}
+
+.returncart .item {
+    display: grid;
+}
+
+.returncart .item .name,
+.returncart .item .returnprice {
+    font-size: x-large;
+    font-weight: bold;
+}
+
+/* Add any additional styles specific to cartstyle.css */
